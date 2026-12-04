@@ -125,11 +125,11 @@ I'm a **Full Stack Developer and Security Engineering enthusiast**, currently pu
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/srivastavHimanshu4503/EightFold-AccountPlanner-Assessment/pull/2) in [srivastavHimanshu4503/EightFold-AccountPlanner-Assessment](https://github.com/srivastavHimanshu4503/EightFold-AccountPlanner-Assessment)
-2. 💪 Opened PR [#2](https://github.com/srivastavHimanshu4503/EightFold-AccountPlanner-Assessment/pull/2) in [srivastavHimanshu4503/EightFold-AccountPlanner-Assessment](https://github.com/srivastavHimanshu4503/EightFold-AccountPlanner-Assessment)
-3. 💪 Opened PR [#1](https://github.com/srivastavHimanshu4503/EightFold-AccountPlanner-Assessment/pull/1) in [srivastavHimanshu4503/EightFold-AccountPlanner-Assessment](https://github.com/srivastavHimanshu4503/EightFold-AccountPlanner-Assessment)
-4. 🎉 Merged PR [#1](https://github.com/srivastavHimanshu4503/EightFold-AccountPlanner-Assessment/pull/1) in [srivastavHimanshu4503/EightFold-AccountPlanner-Assessment](https://github.com/srivastavHimanshu4503/EightFold-AccountPlanner-Assessment)
-5. 💪 Opened PR [#87](https://github.com/mayankrajray/MediEase/pull/87) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+1. 🔒 Closed issue [#90](https://github.com/mayankrajray/MediEase/issues/90) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+2. 🎉 Merged PR [#91](https://github.com/mayankrajray/MediEase/pull/91) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+3. 💪 Opened PR [#91](https://github.com/mayankrajray/MediEase/pull/91) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+4. ❗ Opened issue [#90](https://github.com/mayankrajray/MediEase/issues/90) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+5. 🔒 Closed issue [#82](https://github.com/mayankrajray/MediEase/issues/82) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
 <!--END_SECTION:activity-->
 
 ---

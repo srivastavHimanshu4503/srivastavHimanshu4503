@@ -125,11 +125,11 @@ I'm a **Full Stack Developer and Security Engineering enthusiast**, currently pu
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#90](https://github.com/mayankrajray/MediEase/issues/90) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
-2. 🎉 Merged PR [#91](https://github.com/mayankrajray/MediEase/pull/91) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
-3. 💪 Opened PR [#91](https://github.com/mayankrajray/MediEase/pull/91) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
-4. ❗ Opened issue [#90](https://github.com/mayankrajray/MediEase/issues/90) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
-5. 🔒 Closed issue [#82](https://github.com/mayankrajray/MediEase/issues/82) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+1. 💪 Opened PR [#23](https://github.com/srivastavHimanshu4503/QuizForge/pull/23) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+2. 🎉 Merged PR [#17](https://github.com/srivastavHimanshu4503/QuizForge/pull/17) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+3. ❌ Closed PR [#14](https://github.com/srivastavHimanshu4503/QuizForge/pull/14) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+4. 🗣 Commented on [#14](https://github.com/srivastavHimanshu4503/QuizForge/pull/14#issuecomment-7532577442) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+5. ❌ Closed PR [#15](https://github.com/srivastavHimanshu4503/QuizForge/pull/15) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
 <!--END_SECTION:activity-->
 
 ---

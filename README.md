@@ -125,11 +125,11 @@ I'm a **Full Stack Developer and Security Engineering enthusiast**, currently pu
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#23](https://github.com/srivastavHimanshu4503/QuizForge/pull/23) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
-2. 💪 Opened PR [#23](https://github.com/srivastavHimanshu4503/QuizForge/pull/23) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
-3. 🎉 Merged PR [#17](https://github.com/srivastavHimanshu4503/QuizForge/pull/17) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
-4. ❌ Closed PR [#14](https://github.com/srivastavHimanshu4503/QuizForge/pull/14) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
-5. 🗣 Commented on [#14](https://github.com/srivastavHimanshu4503/QuizForge/pull/14#issuecomment-7532577442) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+1. 🎉 Merged PR [#33](https://github.com/srivastavHimanshu4503/QuizForge/pull/33) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+2. 💪 Opened PR [#33](https://github.com/srivastavHimanshu4503/QuizForge/pull/33) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+3. 🎉 Merged PR [#32](https://github.com/srivastavHimanshu4503/QuizForge/pull/32) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+4. ❌ Closed PR [#31](https://github.com/srivastavHimanshu4503/QuizForge/pull/31) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+5. 🗣 Commented on [#31](https://github.com/srivastavHimanshu4503/QuizForge/pull/31#issuecomment-7595267403) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
 <!--END_SECTION:activity-->
 
 ---

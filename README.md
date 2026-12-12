@@ -125,11 +125,11 @@ I'm a **Full Stack Developer and Security Engineering enthusiast**, currently pu
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#33](https://github.com/srivastavHimanshu4503/QuizForge/pull/33) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
-2. 💪 Opened PR [#33](https://github.com/srivastavHimanshu4503/QuizForge/pull/33) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
-3. 🎉 Merged PR [#32](https://github.com/srivastavHimanshu4503/QuizForge/pull/32) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
-4. ❌ Closed PR [#31](https://github.com/srivastavHimanshu4503/QuizForge/pull/31) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
-5. 🗣 Commented on [#31](https://github.com/srivastavHimanshu4503/QuizForge/pull/31#issuecomment-7595267403) in [srivastavHimanshu4503/QuizForge](https://github.com/srivastavHimanshu4503/QuizForge)
+1. ❗ Opened issue [#6074](https://github.com/OWASP/Nest/issues/6074) in [OWASP/Nest](https://github.com/OWASP/Nest)
+2. ℹ️ Labeled issue [#6074](https://github.com/OWASP/Nest/issues/6074) in [OWASP/Nest](https://github.com/OWASP/Nest)
+3. 🗣 Commented on [#6069](https://github.com/OWASP/Nest/issues/6069#issuecomment-7629330409) in [OWASP/Nest](https://github.com/OWASP/Nest)
+4. 🗣 Commented on [#44341](https://github.com/RocketChat/Rocket.Chat/pull/44341#issuecomment-7622294998) in [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)
+5. 🗣 Commented on [#44341](https://github.com/RocketChat/Rocket.Chat/pull/44341#issuecomment-7621683057) in [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)
 <!--END_SECTION:activity-->
 
 ---

@@ -125,11 +125,11 @@ I'm a **Full Stack Developer and Security Engineering enthusiast**, currently pu
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#23](https://github.com/srivastavHimanshu4503/break-the-bot/pull/23) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
-2. 💪 Opened PR [#23](https://github.com/srivastavHimanshu4503/break-the-bot/pull/23) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
-3. 🎉 Merged PR [#22](https://github.com/srivastavHimanshu4503/break-the-bot/pull/22) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
-4. 🎉 Merged PR [#21](https://github.com/srivastavHimanshu4503/break-the-bot/pull/21) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
-5. 💪 Opened PR [#22](https://github.com/srivastavHimanshu4503/break-the-bot/pull/22) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
+1. 🎉 Merged PR [#25](https://github.com/srivastavHimanshu4503/break-the-bot/pull/25) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
+2. 💪 Opened PR [#25](https://github.com/srivastavHimanshu4503/break-the-bot/pull/25) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
+3. 🎉 Merged PR [#24](https://github.com/srivastavHimanshu4503/break-the-bot/pull/24) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
+4. 💪 Opened PR [#24](https://github.com/srivastavHimanshu4503/break-the-bot/pull/24) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
+5. 🎉 Merged PR [#23](https://github.com/srivastavHimanshu4503/break-the-bot/pull/23) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
 <!--END_SECTION:activity-->
 
 ---

@@ -125,11 +125,11 @@ I'm a **Full Stack Developer and Security Engineering enthusiast**, currently pu
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Local CP Judge v1.0](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.0) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
-2. 🎉 Merged PR [#29](https://github.com/srivastavHimanshu4503/break-the-bot/pull/29) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
-3. 🎉 Merged PR [#28](https://github.com/srivastavHimanshu4503/break-the-bot/pull/28) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
-4. 💪 Opened PR [#29](https://github.com/srivastavHimanshu4503/break-the-bot/pull/29) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
-5. 🎉 Merged PR [#27](https://github.com/srivastavHimanshu4503/break-the-bot/pull/27) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
+1. 🚀 Published release [Local CP Judge v1.3](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.3) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
+2. 🚀 Published release [Local CP Judge v1.2](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.2) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
+3. 🚀 Published release [Local CP Judge v1.1](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.1) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
+4. 🚀 Published release [Local CP Judge v1.0](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.0) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
+5. 🎉 Merged PR [#29](https://github.com/srivastavHimanshu4503/break-the-bot/pull/29) in [srivastavHimanshu4503/break-the-bot](https://github.com/srivastavHimanshu4503/break-the-bot)
 <!--END_SECTION:activity-->
 
 ---

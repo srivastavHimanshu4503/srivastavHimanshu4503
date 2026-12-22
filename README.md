@@ -125,11 +125,11 @@ I'm a **Full Stack Developer and Security Engineering enthusiast**, currently pu
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Local CP Judge v1.4](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.4) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
-2. 🚀 Published release [Local CP Judge v1.3](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.3) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
-3. 🚀 Published release [Local CP Judge v1.2](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.2) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
-4. 🚀 Published release [Local CP Judge v1.1](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.1) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
-5. 🚀 Published release [Local CP Judge v1.0](https://github.com/srivastavHimanshu4503/local-cp-judge/releases/tag/v1.0) in [srivastavHimanshu4503/local-cp-judge](https://github.com/srivastavHimanshu4503/local-cp-judge)
+1. ❗ Opened issue [#96](https://github.com/mayankrajray/MediEase/issues/96) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+2. 🎉 Merged PR [#93](https://github.com/mayankrajray/MediEase/pull/93) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+3. 🔒 Closed issue [#92](https://github.com/mayankrajray/MediEase/issues/92) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+4. 💪 Opened PR [#95](https://github.com/mayankrajray/MediEase/pull/95) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+5. ❗ Opened issue [#94](https://github.com/mayankrajray/MediEase/issues/94) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
 <!--END_SECTION:activity-->
 
 ---

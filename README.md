@@ -125,11 +125,11 @@ I'm a **Full Stack Developer and Security Engineering enthusiast**, currently pu
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#111](https://github.com/mayankrajray/MediEase/pull/111) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
-2. 💪 Opened PR [#111](https://github.com/mayankrajray/MediEase/pull/111) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
-3. ❗ Opened issue [#110](https://github.com/mayankrajray/MediEase/issues/110) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
-4. 🔒 Closed issue [#108](https://github.com/mayankrajray/MediEase/issues/108) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
-5. 🎉 Merged PR [#109](https://github.com/mayankrajray/MediEase/pull/109) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+1. 🔒 Closed issue [#114](https://github.com/mayankrajray/MediEase/issues/114) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+2. 🗣 Commented on [#114](https://github.com/mayankrajray/MediEase/issues/114#issuecomment-8099978081) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+3. 🎉 Merged PR [#115](https://github.com/mayankrajray/MediEase/pull/115) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+4. 💪 Opened PR [#115](https://github.com/mayankrajray/MediEase/pull/115) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
+5. ❗ Opened issue [#114](https://github.com/mayankrajray/MediEase/issues/114) in [mayankrajray/MediEase](https://github.com/mayankrajray/MediEase)
 <!--END_SECTION:activity-->
 
 ---
